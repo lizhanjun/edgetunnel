@@ -10,3 +10,5 @@
 - 上游仓库：cmliu/edgetunnel，本 fork 用 .github/workflows/sync.yml 每日自动同步上游
 
 维护备注：本机 git 访问 GitHub 需关闭证书吊销检查（git config --global http.schannelCheckRevoke false）。
+
+- Cloudflare GitHub App 已于 2026-12-08 重装，恢复 push 自动部署
